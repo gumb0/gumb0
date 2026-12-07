@@ -37,9 +37,11 @@
 - [The future of EVM - EVM Object Format, Ethereum Meetup Berlin November 2021](https://youtu.be/wa1qCKR8ig8?t=5265)
 - [Anatomy of an Ethereum Client, Devcon 3](https://www.youtube.com/watch?v=TOhvBIeSdnU)
 
-### 🕵️‍♂️ Security audits
+### 🕵️‍♂️ Security
 
 - Polygon zkEVM security audits.
 	- https://github.com/spearbit/portfolio/blob/master/pdfs/PolygonzkEVM-Protocol/zkEVM-engagement-1-Spearbit-27-March.pdf
 	- https://github.com/spearbit/portfolio/blob/master/pdfs/PolygonzkEVM-Protocol/zkEVM-engagement-2-Spearbit-27-March.pdf
 	- https://github.com/spearbit/portfolio/blob/master/pdfs/PolygonzkEVM-Protocol/zkEVM-engagement-3-Spearbit-6-April.pdf
+
+- I've participated in [Paradigm CTF](https://ctftime.org/team/184569) once.
