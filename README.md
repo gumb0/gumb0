@@ -7,6 +7,7 @@
 
 ### 🔧 Notable projects
 
+- [Arkiv Community RPC](https://nodes.arkiv.network/) - [JSON-RPC load balancer](https://github.com/gumb0/arkiv-community-lb) for [Arkiv Network](https://arkiv.network/) nodes + marketplace-like mechanism for joining the pool of nodes behind load balancer + [node tooling](https://github.com/gumb0/arkiv-community-node). 
 - [EOF (EVM Object Format)](https://evmobjectformat.xyz) - series of proposals for evolving EVM into something that doesn't suck.
 - [evmone](https://github.com/ipsilon/evmone) - the fastest EVM interpreter out there. Supports [EVMC](https://github.com/ipsilon/evmc) interface.
 - [Fizzy](https://github.com/wasmx/fizzy) - fast, deterministic, and pedantic WebAssembly interpreter written in C++.
