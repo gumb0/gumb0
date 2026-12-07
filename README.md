@@ -33,7 +33,7 @@
 ### 📊 Presentations
 
 - [Zoom in on EOF stack validation by Andrei Maiboroda | Devcon SEA](https://www.youtube.com/watch?v=80szRrNW0MM)
-- [EVM Future Panel Discussion, EVM Summit, Devconnect Istanbul](https://streameth.org/65a90bf27932ebe436ba9348/watch?session=65b8f8d7a5b2d09b88ec1a1c)
+- [EVM Future Panel Discussion, EVM Summit, Devconnect Istanbul](https://streameth.org/watch/65b8f8d7a5b2d09b88ec1a1c)
 - [PEEPanEIP#70: EVM Object Format (EIP-3540 & EIP-3670)](https://www.youtube.com/watch?v=GMeRA-xPp-E)
 - [The future of EVM - EVM Object Format, Ethereum Meetup Berlin November 2021](https://youtu.be/wa1qCKR8ig8?t=5265)
 - [Anatomy of an Ethereum Client, Devcon 3](https://www.youtube.com/watch?v=TOhvBIeSdnU)
